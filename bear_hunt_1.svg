@@ -1,0 +1,38 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Forest Background -->
+  <rect width="400" height="300" fill="#1a5a3e"/>
+  
+  <!-- Trees -->
+  <path d="M50 250 L70 180 L90 250 Z" fill="#0d4025"/>
+  <path d="M120 250 L140 170 L160 250 Z" fill="#0d4025"/>
+  <path d="M300 250 L320 175 L340 250 Z" fill="#0d4025"/>
+  <path d="M350 250 L370 185 L390 250 Z" fill="#0d4025"/>
+  
+  <!-- Mountains -->
+  <path d="M0 150 L100 50 L200 150 Z" fill="#2d3748"/>
+  <path d="M150 150 L250 60 L350 150 Z" fill="#2d3748"/>
+  <path d="M300 150 L400 70 L400 150 Z" fill="#2d3748"/>
+  
+  <!-- Bear -->
+  <ellipse cx="200" cy="220" rx="25" ry="15" fill="#4a2c17"/>
+  <circle cx="200" cy="200" r="20" fill="#4a2c17"/>
+  <circle cx="190" cy="195" r="3" fill="#000"/>
+  <circle cx="210" cy="195" r="3" fill="#000"/>
+  <ellipse cx="200" cy="205" rx="2" ry="1" fill="#000"/>
+  <circle cx="180" cy="185" r="5" fill="#4a2c17"/>
+  <circle cx="220" cy="185" r="5" fill="#4a2c17"/>
+  
+  <!-- Hunter in distance -->
+  <rect x="100" y="210" width="8" height="15" fill="#8B4513"/>
+  <circle cx="104" cy="205" r="4" fill="#FDBCB4"/>
+  <rect x="96" y="215" width="4" height="8" fill="#2C5530"/>
+  <rect x="108" y="215" width="4" height="8" fill="#2C5530"/>
+  
+  <!-- Rifle -->
+  <rect x="90" y="208" width="12" height="2" fill="#654321"/>
+  
+  <!-- Text overlay -->
+  <rect x="10" y="10" width="380" height="40" fill="#000" fill-opacity="0.7"/>
+  <text x="200" y="25" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">BLACK BEAR HUNTING - BRITISH COLUMBIA</text>
+  <text x="200" y="40" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12">Premium Wilderness Experience</text>
+</svg>

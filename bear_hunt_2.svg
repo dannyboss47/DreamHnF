@@ -1,0 +1,46 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky and mountains -->
+  <rect width="400" height="300" fill="#87CEEB"/>
+  <path d="M0 200 L150 80 L300 200 Z" fill="#696969"/>
+  <path d="M200 200 L350 90 L400 200 Z" fill="#808080"/>
+  
+  <!-- Forest -->
+  <rect x="0" y="200" width="400" height="100" fill="#228B22"/>
+  
+  <!-- Dense trees -->
+  <path d="M30 250 L45 180 L60 250 Z" fill="#006400"/>
+  <path d="M80 250 L95 175 L110 250 Z" fill="#006400"/>
+  <path d="M130 250 L145 185 L160 250 Z" fill="#006400"/>
+  <path d="M280 250 L295 170 L310 250 Z" fill="#006400"/>
+  <path d="M330 250 L345 180 L360 250 Z" fill="#006400"/>
+  
+  <!-- Large bear in clearing -->
+  <ellipse cx="200" cy="235" rx="35" ry="20" fill="#2F1B14"/>
+  <circle cx="200" cy="210" r="25" fill="#2F1B14"/>
+  <circle cx="185" cy="200" r="4" fill="#000"/>
+  <circle cx="215" cy="200" r="4" fill="#000"/>
+  <ellipse cx="200" cy="210" rx="3" ry="2" fill="#000"/>
+  <circle cx="170" cy="190" r="7" fill="#2F1B14"/>
+  <circle cx="230" cy="190" r="7" fill="#2F1B14"/>
+  
+  <!-- Bear paws -->
+  <ellipse cx="175" cy="250" rx="8" ry="6" fill="#1a0e0a"/>
+  <ellipse cx="225" cy="250" rx="8" ry="6" fill="#1a0e0a"/>
+  <ellipse cx="185" cy="255" rx="6" ry="4" fill="#1a0e0a"/>
+  <ellipse cx="215" cy="255" rx="6" ry="4" fill="#1a0e0a"/>
+  
+  <!-- Hunter with guide -->
+  <rect x="320" y="220" width="8" height="18" fill="#8B4513"/>
+  <circle cx="324" cy="215" r="4" fill="#FDBCB4"/>
+  <rect x="334" y="220" width="8" height="18" fill="#654321"/>
+  <circle cx="338" cy="215" r="4" fill="#FDBCB4"/>
+  
+  <!-- Hunting equipment -->
+  <rect x="315" y="213" width="15" height="2" fill="#2F4F4F"/>
+  <circle cx="340" cy="210" r="2" fill="#FFD700"/>
+  
+  <!-- Text overlay -->
+  <rect x="10" y="260" width="380" height="35" fill="#000" fill-opacity="0.8"/>
+  <text x="200" y="275" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="13" font-weight="bold">GUIDED BEAR TRACKING</text>
+  <text x="200" y="290" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="11">Professional Guide & Equipment Included</text>
+</svg>

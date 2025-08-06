@@ -1,0 +1,42 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sunset sky -->
+  <rect width="400" height="300" fill="#FF6347"/>
+  <rect width="400" height="150" fill="#FFB347"/>
+  <circle cx="350" cy="80" r="30" fill="#FFD700"/>
+  
+  <!-- Mountain silhouette -->
+  <path d="M0 180 L100 60 L200 140 L300 70 L400 160 L400 300 L0 300 Z" fill="#2F2F2F"/>
+  
+  <!-- Lake reflection -->
+  <ellipse cx="200" cy="220" rx="120" ry="30" fill="#4682B4"/>
+  <ellipse cx="200" cy="220" rx="100" ry="25" fill="#5F9EA0"/>
+  
+  <!-- Bear at water's edge -->
+  <ellipse cx="150" cy="235" rx="30" ry="18" fill="#654321"/>
+  <circle cx="150" cy="215" r="22" fill="#654321"/>
+  <circle cx="140" cy="208" r="3" fill="#000"/>
+  <circle cx="160" cy="208" r="3" fill="#000"/>
+  <ellipse cx="150" cy="218" rx="2" ry="1" fill="#000"/>
+  <circle cx="130" cy="200" r="6" fill="#654321"/>
+  <circle cx="170" cy="200" r="6" fill="#654321"/>
+  
+  <!-- Water ripples -->
+  <ellipse cx="180" cy="225" rx="15" ry="3" fill="none" stroke="#87CEEB" stroke-width="2"/>
+  <ellipse cx="170" cy="232" rx="20" ry="4" fill="none" stroke="#87CEEB" stroke-width="1"/>
+  
+  <!-- Hunter in canoe -->
+  <ellipse cx="280" cy="215" rx="25" ry="8" fill="#8B4513"/>
+  <rect x="275" y="210" width="6" height="12" fill="#DEB887"/>
+  <circle cx="278" cy="206" r="3" fill="#FDBCB4"/>
+  <rect x="285" y="210" width="6" height="12" fill="#228B22"/>
+  <circle cx="288" cy="206" r="3" fill="#FDBCB4"/>
+  
+  <!-- Paddle -->
+  <rect x="270" y="200" width="12" height="2" fill="#8B4513"/>
+  <ellipse cx="268" cy="201" rx="3" ry="5" fill="#8B4513"/>
+  
+  <!-- Text overlay -->
+  <rect x="10" y="10" width="380" height="40" fill="#000" fill-opacity="0.7"/>
+  <text x="200" y="25" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">REMOTE WILDERNESS BEAR HUNTING</text>
+  <text x="200" y="40" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12">Fly-in Access • Pristine Territory</text>
+</svg>
